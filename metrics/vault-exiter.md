@@ -1,6 +1,6 @@
 # Vault-exiter
 
-_Updated: 2026-12-01T01:21:22.604Z_
+_Updated: 2026-12-01T01:26:26.639Z_
 
 Polling guardian for Phase 3. Watches every harness-confirmed position and polls `/api/score` at ~60s cadence. On a degradation transition (ALLOW→WARN/BLOCK, decision→ERROR, or +3000 bps risk jump), it emits an exit event with a would-be-tx payload. **No signing, no broadcast** — Phase 4 swaps the boolean for a real bounded-delegation withdraw.
 
