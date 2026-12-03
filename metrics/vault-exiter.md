@@ -1,14 +1,14 @@
 # Vault-exiter
 
-_Updated: 2026-12-03T21:09:29.040Z_
+_Updated: 2026-12-03T21:14:37.171Z_
 
 Polling guardian for Phase 3. Watches every harness-confirmed position and polls `/api/score` at ~60s cadence. On a degradation transition (ALLOW→WARN/BLOCK, decision→ERROR, or +3000 bps risk jump), it emits an exit event with a would-be-tx payload. **No signing, no broadcast** — Phase 4 swaps the boolean for a real bounded-delegation withdraw.
 
 ## Current state
 
-- open positions: **2**
-- positions exited: **971**
-- total exit events logged: **971**
+- open positions: **3**
+- positions exited: **975**
+- total exit events logged: **975**
 
 ## Trigger rules
 
@@ -23,6 +23,10 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 
 | ts | intent | protocol | entry → current | drift | trigger |
 |---|---|---|---|---|---|
+| 2026-12-03 21:14:37 | `spot-swap-base-2026-12-03-003` | uniswap-v3-base | ALLOW/500 → ERROR/-1 | -501 | became_error |
+| 2026-12-03 21:14:36 | `spot-swap-base-2026-12-03-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
+| 2026-12-03 21:14:36 | `spot-swap-base-2026-12-03-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
+| 2026-12-03 21:14:35 | `passive-lp-kumbaya-2026-12-03-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-12-02 20:10:59 | `spot-swap-base-2026-12-02-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-02 20:10:59 | `spot-swap-base-2026-12-02-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-02 20:05:53 | `passive-lp-kumbaya-2026-12-02-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
@@ -49,10 +53,6 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 | 2026-11-28 15:06:16 | `passive-lp-kumbaya-2026-11-28-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-11-27 13:51:47 | `spot-swap-base-2026-11-27-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-11-27 13:51:46 | `passive-lp-kumbaya-2026-11-27-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
-| 2026-11-27 13:46:42 | `spot-swap-base-2026-11-27-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
-| 2026-11-27 13:46:41 | `spot-swap-base-2026-11-27-003` | uniswap-v3-base | ALLOW/500 → ERROR/-1 | -501 | became_error |
-| 2026-11-27 13:46:40 | `passive-lp-kumbaya-2026-11-27-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
-| 2026-11-26 12:36:41 | `spot-swap-base-2026-11-24-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 
 ## How to read this
 
