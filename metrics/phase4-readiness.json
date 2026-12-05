@@ -1,8 +1,8 @@
 {
-  "computed_at": "2026-12-04T12:40:23.631Z",
+  "computed_at": "2026-12-05T13:54:44.492Z",
   "phase4_start": "2026-05-09",
   "earliest_unlock": "2026-08-07",
-  "days_since_start": 209,
+  "days_since_start": 210,
   "days_until_earliest_unlock": 0,
   "floors": {
     "allow_false_neg_max": 0.02,
@@ -10,21 +10,21 @@
     "min_samples_per_cohort": 100
   },
   "totals": {
-    "probe_rows": 122274,
-    "outcome_patches": 223248
+    "probe_rows": 122874,
+    "outcome_patches": 224448
   },
   "horizons": {
     "7d": {
       "safe": {
         "ALLOW": {
-          "samples": 39189,
+          "samples": 39541,
           "loss": 7591,
-          "rate": 0.1937023144249662
+          "rate": 0.1919779469411497
         },
         "WARN": {
-          "samples": 5158,
+          "samples": 5206,
           "loss": 710,
-          "rate": 0.13765025203567274
+          "rate": 0.13638109873223203
         },
         "BLOCK": {
           "samples": 6,
@@ -39,19 +39,19 @@
       },
       "risky": {
         "ALLOW": {
-          "samples": 688,
+          "samples": 692,
           "loss": 97,
-          "rate": 0.14098837209302326
+          "rate": 0.14017341040462428
         },
         "WARN": {
-          "samples": 26949,
+          "samples": 27117,
           "loss": 1578,
-          "rate": 0.05855504842480241
+          "rate": 0.058192277906848104
         },
         "BLOCK": {
-          "samples": 4791,
+          "samples": 4819,
           "loss": 224,
-          "rate": 0.04675433103736172
+          "rate": 0.046482672753683334
         },
         "ERROR": {
           "samples": 6622,
@@ -61,19 +61,19 @@
       },
       "all": {
         "ALLOW": {
-          "samples": 39877,
+          "samples": 40233,
           "loss": 7688,
-          "rate": 0.1927928379767786
+          "rate": 0.19108691869858077
         },
         "WARN": {
-          "samples": 32107,
+          "samples": 32323,
           "loss": 2288,
-          "rate": 0.0712617186283365
+          "rate": 0.07078550877084429
         },
         "BLOCK": {
-          "samples": 4797,
+          "samples": 4825,
           "loss": 224,
-          "rate": 0.046695851573900354
+          "rate": 0.046424870466321246
         },
         "ERROR": {
           "samples": 41443,
@@ -85,14 +85,14 @@
     "30d": {
       "safe": {
         "ALLOW": {
-          "samples": 31654,
+          "samples": 32006,
           "loss": 6429,
-          "rate": 0.20310229354899856
+          "rate": 0.20086858713991126
         },
         "WARN": {
-          "samples": 4131,
+          "samples": 4179,
           "loss": 578,
-          "rate": 0.13991769547325103
+          "rate": 0.13831060062215841
         },
         "BLOCK": {
           "samples": 6,
@@ -107,19 +107,19 @@
       },
       "risky": {
         "ALLOW": {
-          "samples": 604,
+          "samples": 608,
           "loss": 178,
-          "rate": 0.2947019867549669
+          "rate": 0.29276315789473684
         },
         "WARN": {
-          "samples": 23384,
+          "samples": 23552,
           "loss": 1471,
-          "rate": 0.06290626069107082
+          "rate": 0.06245754076086957
         },
         "BLOCK": {
-          "samples": 4184,
+          "samples": 4212,
           "loss": 207,
-          "rate": 0.04947418738049713
+          "rate": 0.049145299145299144
         },
         "ERROR": {
           "samples": 6478,
@@ -129,19 +129,19 @@
       },
       "all": {
         "ALLOW": {
-          "samples": 32258,
+          "samples": 32614,
           "loss": 6607,
-          "rate": 0.20481740963481926
+          "rate": 0.20258171337462438
         },
         "WARN": {
-          "samples": 27515,
+          "samples": 27731,
           "loss": 2049,
-          "rate": 0.07446847174268581
+          "rate": 0.07388842811294219
         },
         "BLOCK": {
-          "samples": 4190,
+          "samples": 4218,
           "loss": 207,
-          "rate": 0.049403341288782814
+          "rate": 0.04907539118065434
         },
         "ERROR": {
           "samples": 41061,
@@ -153,14 +153,14 @@
   },
   "phase4_gates": {
     "allow_false_neg": {
-      "value": 0.1927928379767786,
-      "samples": 39877,
+      "value": 0.19108691869858077,
+      "samples": 40233,
       "samples_ok": true,
       "floor_pass": false
     },
     "block_precision": {
-      "value": 0.046695851573900354,
-      "samples": 4797,
+      "value": 0.046424870466321246,
+      "samples": 4825,
       "samples_ok": true,
       "floor_pass": false
     }
