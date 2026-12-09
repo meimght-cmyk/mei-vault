@@ -1,8 +1,8 @@
 {
-  "computed_at": "2026-12-08T17:50:53.349Z",
+  "computed_at": "2026-12-09T19:08:31.854Z",
   "phase4_start": "2026-05-09",
   "earliest_unlock": "2026-08-07",
-  "days_since_start": 213,
+  "days_since_start": 214,
   "days_until_earliest_unlock": 0,
   "floors": {
     "allow_false_neg_max": 0.02,
@@ -10,21 +10,21 @@
     "min_samples_per_cohort": 100
   },
   "totals": {
-    "probe_rows": 124674,
-    "outcome_patches": 228198
+    "probe_rows": 125274,
+    "outcome_patches": 229398
   },
   "horizons": {
     "7d": {
       "safe": {
         "ALLOW": {
-          "samples": 40597,
+          "samples": 40949,
           "loss": 7591,
-          "rate": 0.1869842599206838
+          "rate": 0.1853769322816186
         },
         "WARN": {
-          "samples": 5350,
+          "samples": 5398,
           "loss": 710,
-          "rate": 0.13271028037383178
+          "rate": 0.13153019636902558
         },
         "BLOCK": {
           "samples": 6,
@@ -39,19 +39,19 @@
       },
       "risky": {
         "ALLOW": {
-          "samples": 704,
+          "samples": 708,
           "loss": 97,
-          "rate": 0.1377840909090909
+          "rate": 0.1370056497175141
         },
         "WARN": {
-          "samples": 27621,
+          "samples": 27789,
           "loss": 1578,
-          "rate": 0.05713044422721842
+          "rate": 0.05678505883623016
         },
         "BLOCK": {
-          "samples": 4903,
+          "samples": 4931,
           "loss": 224,
-          "rate": 0.045686314501325716
+          "rate": 0.04542689109714054
         },
         "ERROR": {
           "samples": 6622,
@@ -61,19 +61,19 @@
       },
       "all": {
         "ALLOW": {
-          "samples": 41301,
+          "samples": 41657,
           "loss": 7688,
-          "rate": 0.18614561390765358
+          "rate": 0.18455481671747845
         },
         "WARN": {
-          "samples": 32971,
+          "samples": 33187,
           "loss": 2288,
-          "rate": 0.06939431621728186
+          "rate": 0.06894265826980445
         },
         "BLOCK": {
-          "samples": 4909,
+          "samples": 4937,
           "loss": 224,
-          "rate": 0.04563047463841923
+          "rate": 0.04537168320842617
         },
         "ERROR": {
           "samples": 41443,
@@ -85,14 +85,14 @@
     "30d": {
       "safe": {
         "ALLOW": {
-          "samples": 33150,
+          "samples": 33463,
           "loss": 6429,
-          "rate": 0.1939366515837104
+          "rate": 0.1921226429190449
         },
         "WARN": {
-          "samples": 4335,
+          "samples": 4379,
           "loss": 578,
-          "rate": 0.13333333333333333
+          "rate": 0.13199360584608358
         },
         "BLOCK": {
           "samples": 6,
@@ -100,67 +100,67 @@
           "rate": 0
         },
         "ERROR": {
-          "samples": 34583,
-          "loss": 1398,
-          "rate": 0.04042448601914235
+          "samples": 34626,
+          "loss": 1402,
+          "rate": 0.04048980534858199
         }
       },
       "risky": {
         "ALLOW": {
-          "samples": 621,
+          "samples": 625,
           "loss": 178,
-          "rate": 0.286634460547504
+          "rate": 0.2848
         },
         "WARN": {
-          "samples": 24098,
+          "samples": 24239,
           "loss": 1471,
-          "rate": 0.061042410158519377
+          "rate": 0.0606873220842444
         },
         "BLOCK": {
-          "samples": 4303,
+          "samples": 4330,
           "loss": 207,
-          "rate": 0.04810597257727167
+          "rate": 0.04780600461893764
         },
         "ERROR": {
-          "samples": 6478,
-          "loss": 2996,
-          "rate": 0.462488422352578
+          "samples": 6506,
+          "loss": 3024,
+          "rate": 0.46480172148785737
         }
       },
       "all": {
         "ALLOW": {
-          "samples": 33771,
+          "samples": 34088,
           "loss": 6607,
-          "rate": 0.1956412306416748
+          "rate": 0.19382187279981225
         },
         "WARN": {
-          "samples": 28433,
+          "samples": 28618,
           "loss": 2049,
-          "rate": 0.07206415081067773
+          "rate": 0.0715982947795094
         },
         "BLOCK": {
-          "samples": 4309,
+          "samples": 4336,
           "loss": 207,
-          "rate": 0.04803898816430727
+          "rate": 0.047739852398523984
         },
         "ERROR": {
-          "samples": 41061,
-          "loss": 4394,
-          "rate": 0.10701151944667689
+          "samples": 41132,
+          "loss": 4426,
+          "rate": 0.10760478459593503
         }
       }
     }
   },
   "phase4_gates": {
     "allow_false_neg": {
-      "value": 0.18614561390765358,
-      "samples": 41301,
+      "value": 0.18455481671747845,
+      "samples": 41657,
       "samples_ok": true,
       "floor_pass": false
     },
     "block_precision": {
-      "value": 0.04563047463841923,
-      "samples": 4909,
+      "value": 0.04537168320842617,
+      "samples": 4937,
       "samples_ok": true,
       "floor_pass": false
     }
