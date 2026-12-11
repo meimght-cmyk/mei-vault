@@ -6989,7 +6989,7 @@
     "intent_id": "spot-swap-base-2026-12-08-001",
     "last_decision": "ALLOW",
     "last_riskBps": 0,
-    "last_polled_at": "2026-12-11T09:54:29.064Z",
+    "last_polled_at": "2026-12-11T09:59:37.545Z",
     "status": "OPEN"
   },
   "spot-swap-base-2026-12-08-002": {
@@ -7059,35 +7059,35 @@
     "intent_id": "passive-lp-kumbaya-2026-12-10-003",
     "last_decision": "ALLOW",
     "last_riskBps": 2000,
-    "last_polled_at": "2026-12-11T09:54:30.355Z",
+    "last_polled_at": "2026-12-11T09:59:39.050Z",
     "status": "OPEN"
   },
   "passive-lp-kumbaya-2026-12-10-002": {
     "intent_id": "passive-lp-kumbaya-2026-12-10-002",
     "last_decision": "ALLOW",
     "last_riskBps": 2000,
-    "last_polled_at": "2026-12-11T09:54:31.595Z",
+    "last_polled_at": "2026-12-11T09:59:40.311Z",
     "status": "OPEN"
   },
   "spot-swap-base-2026-12-10-003": {
     "intent_id": "spot-swap-base-2026-12-10-003",
     "last_decision": "ALLOW",
     "last_riskBps": 500,
-    "last_polled_at": "2026-12-11T09:54:32.649Z",
+    "last_polled_at": "2026-12-11T09:59:41.361Z",
     "status": "OPEN"
   },
   "spot-swap-base-2026-12-10-002": {
     "intent_id": "spot-swap-base-2026-12-10-002",
     "last_decision": "ALLOW",
     "last_riskBps": 0,
-    "last_polled_at": "2026-12-11T09:54:33.599Z",
+    "last_polled_at": "2026-12-11T09:59:42.408Z",
     "status": "OPEN"
   },
   "spot-swap-base-2026-12-10-001": {
     "intent_id": "spot-swap-base-2026-12-10-001",
     "last_decision": "ALLOW",
     "last_riskBps": 0,
-    "last_polled_at": "2026-12-11T09:54:34.484Z",
+    "last_polled_at": "2026-12-11T09:59:43.454Z",
     "status": "OPEN"
   }
 }
