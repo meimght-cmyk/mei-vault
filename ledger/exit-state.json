@@ -6987,10 +6987,10 @@
   },
   "spot-swap-base-2026-12-08-001": {
     "intent_id": "spot-swap-base-2026-12-08-001",
-    "last_decision": "ALLOW",
-    "last_riskBps": 0,
-    "last_polled_at": "2026-12-11T21:04:21.035Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-11T21:09:28.896Z",
+    "status": "EXITED"
   },
   "spot-swap-base-2026-12-08-002": {
     "intent_id": "spot-swap-base-2026-12-08-002",
@@ -7057,37 +7057,37 @@
   },
   "passive-lp-kumbaya-2026-12-10-003": {
     "intent_id": "passive-lp-kumbaya-2026-12-10-003",
-    "last_decision": "ALLOW",
-    "last_riskBps": 2000,
-    "last_polled_at": "2026-12-11T21:04:22.394Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-11T21:09:29.400Z",
+    "status": "EXITED"
   },
   "passive-lp-kumbaya-2026-12-10-002": {
     "intent_id": "passive-lp-kumbaya-2026-12-10-002",
     "last_decision": "ALLOW",
     "last_riskBps": 2000,
-    "last_polled_at": "2026-12-11T21:04:23.632Z",
+    "last_polled_at": "2026-12-11T21:09:30.781Z",
     "status": "OPEN"
   },
   "spot-swap-base-2026-12-10-003": {
     "intent_id": "spot-swap-base-2026-12-10-003",
-    "last_decision": "ALLOW",
-    "last_riskBps": 500,
-    "last_polled_at": "2026-12-11T21:04:24.619Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-11T21:09:31.284Z",
+    "status": "EXITED"
   },
   "spot-swap-base-2026-12-10-002": {
     "intent_id": "spot-swap-base-2026-12-10-002",
-    "last_decision": "ALLOW",
-    "last_riskBps": 0,
-    "last_polled_at": "2026-12-11T21:04:25.811Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-11T21:09:31.788Z",
+    "status": "EXITED"
   },
   "spot-swap-base-2026-12-10-001": {
     "intent_id": "spot-swap-base-2026-12-10-001",
-    "last_decision": "ALLOW",
-    "last_riskBps": 0,
-    "last_polled_at": "2026-12-11T21:04:26.677Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-11T21:09:32.292Z",
+    "status": "EXITED"
   }
 }
