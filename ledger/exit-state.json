@@ -7164,7 +7164,7 @@
     "intent_id": "spot-swap-base-2026-12-13-001",
     "last_decision": "ALLOW",
     "last_riskBps": 0,
-    "last_polled_at": "2026-12-17T04:05:23.586Z",
+    "last_polled_at": "2026-12-17T04:10:28.119Z",
     "status": "OPEN"
   },
   "spot-swap-base-2026-12-13-003": {
@@ -7232,10 +7232,10 @@
   },
   "spot-swap-base-2026-12-16-003": {
     "intent_id": "spot-swap-base-2026-12-16-003",
-    "last_decision": "ALLOW",
-    "last_riskBps": 500,
-    "last_polled_at": "2026-12-17T04:05:24.603Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-17T04:10:28.623Z",
+    "status": "EXITED"
   },
   "spot-swap-base-2026-12-16-002": {
     "intent_id": "spot-swap-base-2026-12-16-002",
