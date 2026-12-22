@@ -7269,7 +7269,7 @@
     "intent_id": "passive-lp-kumbaya-2026-12-17-002",
     "last_decision": "ALLOW",
     "last_riskBps": 2000,
-    "last_polled_at": "2026-12-22T10:41:44.591Z",
+    "last_polled_at": "2026-12-22T10:46:53.312Z",
     "status": "OPEN"
   },
   "passive-lp-kumbaya-2026-12-17-003": {
@@ -7421,10 +7421,10 @@
   },
   "spot-swap-base-2026-12-21-002": {
     "intent_id": "spot-swap-base-2026-12-21-002",
-    "last_decision": "ALLOW",
-    "last_riskBps": 0,
-    "last_polled_at": "2026-12-22T10:41:46.187Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-22T10:46:53.815Z",
+    "status": "EXITED"
   },
   "spot-swap-base-2026-12-21-003": {
     "intent_id": "spot-swap-base-2026-12-21-003",
@@ -7438,6 +7438,41 @@
     "last_decision": "ERROR",
     "last_riskBps": -1,
     "last_polled_at": "2026-12-22T10:36:40.133Z",
+    "status": "EXITED"
+  },
+  "spot-swap-base-2026-12-22-001": {
+    "intent_id": "spot-swap-base-2026-12-22-001",
+    "last_decision": "ALLOW",
+    "last_riskBps": 0,
+    "last_polled_at": "2026-12-22T10:46:49.531Z",
+    "status": "OPEN"
+  },
+  "spot-swap-base-2026-12-22-002": {
+    "intent_id": "spot-swap-base-2026-12-22-002",
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-22T10:46:50.035Z",
+    "status": "EXITED"
+  },
+  "spot-swap-base-2026-12-22-003": {
+    "intent_id": "spot-swap-base-2026-12-22-003",
+    "last_decision": "ALLOW",
+    "last_riskBps": 500,
+    "last_polled_at": "2026-12-22T10:46:51.045Z",
+    "status": "OPEN"
+  },
+  "passive-lp-kumbaya-2026-12-22-002": {
+    "intent_id": "passive-lp-kumbaya-2026-12-22-002",
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-22T10:46:51.549Z",
+    "status": "EXITED"
+  },
+  "passive-lp-kumbaya-2026-12-22-003": {
+    "intent_id": "passive-lp-kumbaya-2026-12-22-003",
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-22T10:46:52.052Z",
     "status": "EXITED"
   }
 }
