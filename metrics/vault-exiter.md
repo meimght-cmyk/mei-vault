@@ -1,14 +1,14 @@
 # Vault-exiter
 
-_Updated: 2026-12-22T10:36:41.145Z_
+_Updated: 2026-12-22T10:41:46.698Z_
 
 Polling guardian for Phase 3. Watches every harness-confirmed position and polls `/api/score` at ~60s cadence. On a degradation transition (ALLOW→WARN/BLOCK, decision→ERROR, or +3000 bps risk jump), it emits an exit event with a would-be-tx payload. **No signing, no broadcast** — Phase 4 swaps the boolean for a real bounded-delegation withdraw.
 
 ## Current state
 
-- open positions: **4**
-- positions exited: **1059**
-- total exit events logged: **1059**
+- open positions: **2**
+- positions exited: **1061**
+- total exit events logged: **1061**
 
 ## Trigger rules
 
@@ -23,6 +23,8 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 
 | ts | intent | protocol | entry → current | drift | trigger |
 |---|---|---|---|---|---|
+| 2026-12-22 10:41:46 | `spot-swap-base-2026-12-20-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
+| 2026-12-22 10:41:45 | `passive-lp-kumbaya-2026-12-21-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-12-22 10:36:40 | `spot-swap-base-2026-12-21-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-22 10:36:39 | `spot-swap-base-2026-12-21-003` | uniswap-v3-base | ALLOW/500 → ERROR/-1 | -501 | became_error |
 | 2026-12-22 10:36:37 | `passive-lp-kumbaya-2026-12-21-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
@@ -51,8 +53,6 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 | 2026-12-17 04:00:18 | `spot-swap-base-2026-12-16-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-17 04:00:18 | `spot-swap-base-2026-12-16-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-16 02:37:22 | `passive-lp-kumbaya-2026-12-15-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
-| 2026-12-15 01:30:09 | `spot-swap-base-2026-12-15-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
-| 2026-12-15 01:25:04 | `spot-swap-base-2026-12-15-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 
 ## How to read this
 
