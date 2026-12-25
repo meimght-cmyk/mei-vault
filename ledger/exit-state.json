@@ -7442,10 +7442,10 @@
   },
   "spot-swap-base-2026-12-22-001": {
     "intent_id": "spot-swap-base-2026-12-22-001",
-    "last_decision": "ALLOW",
-    "last_riskBps": 0,
-    "last_polled_at": "2026-12-25T14:40:52.618Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-25T14:45:59.825Z",
+    "status": "EXITED"
   },
   "spot-swap-base-2026-12-22-002": {
     "intent_id": "spot-swap-base-2026-12-22-002",
@@ -7526,10 +7526,10 @@
   },
   "spot-swap-base-2026-12-24-001": {
     "intent_id": "spot-swap-base-2026-12-24-001",
-    "last_decision": "ALLOW",
-    "last_riskBps": 0,
-    "last_polled_at": "2026-12-25T14:40:53.572Z",
-    "status": "OPEN"
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-25T14:46:00.329Z",
+    "status": "EXITED"
   },
   "spot-swap-base-2026-12-24-002": {
     "intent_id": "spot-swap-base-2026-12-24-002",
@@ -7544,5 +7544,40 @@
     "last_riskBps": -1,
     "last_polled_at": "2026-12-24T13:31:27.994Z",
     "status": "EXITED"
+  },
+  "spot-swap-base-2026-12-25-003": {
+    "intent_id": "spot-swap-base-2026-12-25-003",
+    "last_decision": "ALLOW",
+    "last_riskBps": 500,
+    "last_polled_at": "2026-12-25T14:45:56.224Z",
+    "status": "OPEN"
+  },
+  "spot-swap-base-2026-12-25-002": {
+    "intent_id": "spot-swap-base-2026-12-25-002",
+    "last_decision": "ALLOW",
+    "last_riskBps": 0,
+    "last_polled_at": "2026-12-25T14:45:57.134Z",
+    "status": "OPEN"
+  },
+  "spot-swap-base-2026-12-25-001": {
+    "intent_id": "spot-swap-base-2026-12-25-001",
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-25T14:45:57.637Z",
+    "status": "EXITED"
+  },
+  "passive-lp-kumbaya-2026-12-25-003": {
+    "intent_id": "passive-lp-kumbaya-2026-12-25-003",
+    "last_decision": "ERROR",
+    "last_riskBps": -1,
+    "last_polled_at": "2026-12-25T14:45:58.144Z",
+    "status": "EXITED"
+  },
+  "passive-lp-kumbaya-2026-12-25-002": {
+    "intent_id": "passive-lp-kumbaya-2026-12-25-002",
+    "last_decision": "ALLOW",
+    "last_riskBps": 2000,
+    "last_polled_at": "2026-12-25T14:45:59.322Z",
+    "status": "OPEN"
   }
 }
