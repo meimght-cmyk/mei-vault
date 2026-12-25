@@ -1,14 +1,14 @@
 # Vault-exiter
 
-_Updated: 2026-12-25T14:46:00.336Z_
+_Updated: 2026-12-25T14:51:04.104Z_
 
 Polling guardian for Phase 3. Watches every harness-confirmed position and polls `/api/score` at ~60s cadence. On a degradation transition (ALLOW→WARN/BLOCK, decision→ERROR, or +3000 bps risk jump), it emits an exit event with a would-be-tx payload. **No signing, no broadcast** — Phase 4 swaps the boolean for a real bounded-delegation withdraw.
 
 ## Current state
 
-- open positions: **3**
-- positions exited: **1080**
-- total exit events logged: **1080**
+- open positions: **1**
+- positions exited: **1082**
+- total exit events logged: **1082**
 
 ## Trigger rules
 
@@ -23,6 +23,8 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 
 | ts | intent | protocol | entry → current | drift | trigger |
 |---|---|---|---|---|---|
+| 2026-12-25 14:51:04 | `passive-lp-kumbaya-2026-12-25-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
+| 2026-12-25 14:51:03 | `spot-swap-base-2026-12-25-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-25 14:46:00 | `spot-swap-base-2026-12-24-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-25 14:45:59 | `spot-swap-base-2026-12-22-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-25 14:45:58 | `passive-lp-kumbaya-2026-12-25-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
@@ -51,8 +53,6 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 | 2026-12-21 09:18:18 | `passive-lp-kumbaya-2026-12-20-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-12-21 09:18:16 | `spot-swap-base-2026-12-20-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-21 09:18:16 | `spot-swap-base-2026-12-20-003` | uniswap-v3-base | ALLOW/500 → ERROR/-1 | -501 | became_error |
-| 2026-12-20 08:09:22 | `spot-swap-base-2026-12-19-003` | uniswap-v3-base | ALLOW/500 → ERROR/-1 | -501 | became_error |
-| 2026-12-20 07:59:13 | `passive-lp-kumbaya-2026-12-19-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 
 ## How to read this
 
