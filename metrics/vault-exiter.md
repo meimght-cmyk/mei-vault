@@ -1,14 +1,14 @@
 # Vault-exiter
 
-_Updated: 2026-12-30T21:16:10.406Z_
+_Updated: 2026-12-30T21:21:13.990Z_
 
 Polling guardian for Phase 3. Watches every harness-confirmed position and polls `/api/score` at ~60s cadence. On a degradation transition (ALLOW→WARN/BLOCK, decision→ERROR, or +3000 bps risk jump), it emits an exit event with a would-be-tx payload. **No signing, no broadcast** — Phase 4 swaps the boolean for a real bounded-delegation withdraw.
 
 ## Current state
 
-- open positions: **2**
-- positions exited: **1106**
-- total exit events logged: **1106**
+- open positions: **1**
+- positions exited: **1107**
+- total exit events logged: **1107**
 
 ## Trigger rules
 
@@ -23,6 +23,7 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 
 | ts | intent | protocol | entry → current | drift | trigger |
 |---|---|---|---|---|---|
+| 2026-12-30 21:21:13 | `passive-lp-kumbaya-2026-12-30-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-12-30 21:11:05 | `passive-lp-kumbaya-2026-12-29-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-12-30 21:06:00 | `spot-swap-base-2026-12-29-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-30 21:05:59 | `spot-swap-base-2026-12-30-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
@@ -52,7 +53,6 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 | 2026-12-25 14:46:00 | `spot-swap-base-2026-12-24-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-25 14:45:59 | `spot-swap-base-2026-12-22-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-25 14:45:58 | `passive-lp-kumbaya-2026-12-25-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
-| 2026-12-25 14:45:57 | `spot-swap-base-2026-12-25-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 
 ## How to read this
 
