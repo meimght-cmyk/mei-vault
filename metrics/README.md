@@ -1,20 +1,20 @@
 # Phase 4 readiness
 
-_Updated: 2026-12-30T21:21:24.474Z_
+_Updated: 2026-12-31T22:48:07.641Z_
 
 Phase 4 (vault contract deploy) unlocks only after ≥90 days of probe data **with** the safety floors holding. This dashboard is the public scorecard.
 
 ## Where we are
 
-- 90-day clock started: **2026-05-09** (day 235 of 90)
+- 90-day clock started: **2026-05-09** (day 236 of 90)
 - Earliest unlock: **2026-08-07** (0 days away)
-- Probe rows collected: **137,724**
-- Outcome patches resolved: **253,698**
+- Probe rows collected: **138,324**
+- Outcome patches resolved: **255,048**
 
 ## Phase 4 floors (7-day horizon)
 
-- ❌ **ALLOW false-negative rate**: 15.88% (n=48796) — floor ≤ 2%
-- ❌ **BLOCK precision**: 4.11% (n=5502) — floor ≥ 70%
+- ❌ **ALLOW false-negative rate**: 15.74% (n=49236) — floor ≤ 2%
+- ❌ **BLOCK precision**: 4.08% (n=5537) — floor ≥ 70%
 
 **Overall: ❌ floors not yet met**
 
@@ -23,16 +23,16 @@ Phase 4 (vault contract deploy) unlocks only after ≥90 days of probe data **wi
 ### 7-day horizon
 | cohort | ALLOW | WARN | BLOCK | ERROR |
 |---|---|---|---|---|
-| safe  |   n=48007  loss=7650  rate=15.94% |   n=6379  loss=711  rate=11.15% |   n=   6  loss=  0  rate=0.00% |   n=34982  loss=1010  rate=2.89% |
-| risky |   n= 789  loss= 98  rate=12.42% |   n=31161  loss=1593  rate=5.11% |   n=5496  loss=226  rate=4.11% |   n=6704  loss=2507  rate=37.40% |
-| **all** | **  n=48796  loss=7748  rate=15.88%** | **  n=37540  loss=2304  rate=6.14%** | **  n=5502  loss=226  rate=4.11%** | **  n=41686  loss=3517  rate=8.44%** |
+| safe  |   n=48442  loss=7650  rate=15.79% |   n=6444  loss=711  rate=11.03% |   n=   6  loss=  0  rate=0.00% |   n=34982  loss=1010  rate=2.89% |
+| risky |   n= 794  loss= 98  rate=12.34% |   n=31371  loss=1593  rate=5.08% |   n=5531  loss=226  rate=4.09% |   n=6704  loss=2507  rate=37.40% |
+| **all** | **  n=49236  loss=7748  rate=15.74%** | **  n=37815  loss=2304  rate=6.09%** | **  n=5537  loss=226  rate=4.08%** | **  n=41686  loss=3517  rate=8.44%** |
 
 ### 30-day horizon (window opens 2026-06-08)
 | cohort | ALLOW | WARN | BLOCK | ERROR |
 |---|---|---|---|---|
-| safe  |   n=40333  loss=6550  rate=16.24% |   n=5314  loss=586  rate=11.03% |   n=   6  loss=  0  rate=0.00% |   n=34821  loss=1428  rate=4.10% |
-| risky |   n= 701  loss=178  rate=25.39% |   n=27495  loss=1495  rate=5.44% |   n=4882  loss=211  rate=4.32% |   n=6622  loss=3136  rate=47.36% |
-| **all** | **  n=41034  loss=6728  rate=16.40%** | **  n=32809  loss=2081  rate=6.34%** | **  n=4888  loss=211  rate=4.32%** | **  n=41443  loss=4564  rate=11.01%** |
+| safe  |   n=40685  loss=6554  rate=16.11% |   n=5362  loss=586  rate=10.93% |   n=   6  loss=  0  rate=0.00% |   n=34821  loss=1428  rate=4.10% |
+| risky |   n= 705  loss=178  rate=25.25% |   n=27663  loss=1495  rate=5.40% |   n=4910  loss=211  rate=4.30% |   n=6622  loss=3136  rate=47.36% |
+| **all** | **  n=41390  loss=6732  rate=16.26%** | **  n=33025  loss=2081  rate=6.30%** | **  n=4916  loss=211  rate=4.29%** | **  n=41443  loss=4564  rate=11.01%** |
 
 
 ## How to read this
