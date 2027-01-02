@@ -1,14 +1,14 @@
 # Vault-exiter
 
-_Updated: 2027-01-02T00:00:38.660Z_
+_Updated: 2027-01-02T00:05:45.422Z_
 
 Polling guardian for Phase 3. Watches every harness-confirmed position and polls `/api/score` at ~60s cadence. On a degradation transition (ALLOW→WARN/BLOCK, decision→ERROR, or +3000 bps risk jump), it emits an exit event with a would-be-tx payload. **No signing, no broadcast** — Phase 4 swaps the boolean for a real bounded-delegation withdraw.
 
 ## Current state
 
-- open positions: **1**
-- positions exited: **1112**
-- total exit events logged: **1112**
+- open positions: **3**
+- positions exited: **1115**
+- total exit events logged: **1115**
 
 ## Trigger rules
 
@@ -23,6 +23,9 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 
 | ts | intent | protocol | entry → current | drift | trigger |
 |---|---|---|---|---|---|
+| 2027-01-02 00:05:45 | `passive-lp-kumbaya-2027-01-01-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
+| 2027-01-02 00:05:44 | `passive-lp-kumbaya-2027-01-01-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
+| 2027-01-02 00:05:43 | `spot-swap-base-2027-01-01-003` | uniswap-v3-base | ALLOW/500 → ERROR/-1 | -501 | became_error |
 | 2027-01-01 23:50:32 | `passive-lp-kumbaya-2026-12-31-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-12-31 22:37:59 | `spot-swap-base-2026-12-31-003` | uniswap-v3-base | ALLOW/500 → ERROR/-1 | -501 | became_error |
 | 2026-12-31 22:32:54 | `spot-swap-base-2026-12-31-002` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
@@ -50,9 +53,6 @@ Polling guardian for Phase 3. Watches every harness-confirmed position and polls
 | 2026-12-27 17:53:39 | `passive-lp-kumbaya-2026-12-26-002` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
 | 2026-12-27 16:06:36 | `spot-swap-base-2026-12-26-001` | uniswap-v3-base | ALLOW/0 → ERROR/-1 | -1 | became_error |
 | 2026-12-27 16:06:35 | `passive-lp-kumbaya-2026-12-26-003` | kumbaya | ALLOW/2000 → ERROR/-1 | -2001 | became_error |
-| 2026-12-27 11:31:38 | `spot-swap-base-2026-12-26-003` | uniswap-v3-base | ALLOW/500 → WARN/8148 | +7648 | allow_to_warn |
-| 2026-12-27 11:31:33 | `spot-swap-base-2026-12-25-003` | uniswap-v3-base | ALLOW/500 → WARN/8148 | +7648 | allow_to_warn |
-| 2026-12-27 11:16:16 | `spot-swap-base-2026-12-26-002` | uniswap-v3-base | ALLOW/0 → ALLOW/3000 | +3000 | risk_jump |
 
 ## How to read this
 
